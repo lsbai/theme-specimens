@@ -161,8 +161,8 @@
   },
   {
     "path": "tools/build_catalog.py",
-    "size": 7049,
-    "sha256": "6a76b2a0da3f0b9ef1a03268a1d7a70c2a6a4e8ab2ca886ca93796c03bcf9473"
+    "size": 7163,
+    "sha256": "0aba12bb15b669459882faa14d02b49c7cf052aabef371d900a37ea1c8a135ea"
   },
   {
     "path": "tools/catalog.template.html",
@@ -261,8 +261,8 @@
   },
   {
     "path": "交付/主题标本源码.zip",
-    "size": 234495,
-    "sha256": "dbae74ef178c3a74efc2cd1f43f18bafa731794c91b5145d4b6185ca0b39b834"
+    "size": 234536,
+    "sha256": "4cefa2cc0164f06ade26d19e6e33fc1c030446b2abe1782bafd34f0010c21865"
   },
   {
     "path": "验证报告/analyze.log",
