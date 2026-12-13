@@ -1,0 +1,137 @@
+{
+  "apkSha256": "8d35edea3aa86622421ecc565f12e32c2e9fc47cbd7a2c5743722571c3753586",
+  "package": "com.qytapp.clients.apex",
+  "version": "7.5.1",
+  "appLabel": "青云梯-极速版",
+  "seeds": [
+    {
+      "name": "可可棕",
+      "argb": "FF795548",
+      "encoding": "Dart signed varint, end marker 0xC0",
+      "bytes": "482a657bcf",
+      "fileOffset": "0x3e130"
+    },
+    {
+      "name": "晴空蓝",
+      "argb": "FF03A9F4",
+      "encoding": "Dart signed varint, end marker 0xC0",
+      "bytes": "74530e78cf",
+      "fileOffset": "0x3e12b"
+    },
+    {
+      "name": "明黄",
+      "argb": "FFFFFF00",
+      "encoding": "Dart signed varint, end marker 0xC0",
+      "bytes": "007e7f7fcf",
+      "fileOffset": "0x3e126"
+    },
+    {
+      "name": "雾蓝灰",
+      "argb": "FFBBC9CC",
+      "encoding": "Dart signed varint, end marker 0xC0",
+      "bytes": "4c136f7dcf",
+      "fileOffset": "0x3e121"
+    },
+    {
+      "name": "嫩叶绿",
+      "argb": "FFABD397",
+      "encoding": "Dart signed varint, end marker 0xC0",
+      "bytes": "17272f7dcf",
+      "fileOffset": "0x3e11c"
+    },
+    {
+      "name": "藕粉",
+      "argb": "FFD8C0C3",
+      "encoding": "Dart signed varint, end marker 0xC0",
+      "bytes": "4301637ecf",
+      "fileOffset": "0x3e117"
+    },
+    {
+      "name": "鸢尾紫",
+      "argb": "FF665390",
+      "encoding": "Dart signed varint, end marker 0xC0",
+      "bytes": "1027197bcf",
+      "fileOffset": "0x3e112"
+    }
+  ],
+  "variants": {
+    "content": [
+      "0x4e567",
+      "0x50b4e"
+    ],
+    "tonalSpot": [
+      "0x71344",
+      "0x166b78"
+    ],
+    "fidelity": [
+      "0x4d49e",
+      "0x112dcf"
+    ],
+    "vibrant": [
+      "0x5fffb",
+      "0x166146"
+    ],
+    "expressive": [
+      "0xdf431",
+      "0x803c1"
+    ],
+    "neutral": [
+      "0x5686a",
+      "0x9ba0a"
+    ],
+    "monochrome": [
+      "0x722a1",
+      "0x12fe0d"
+    ],
+    "rainbow": [
+      "0xae163",
+      "0xc1a04"
+    ],
+    "fruitSalad": [
+      "0x93e9b",
+      "0xf0a2c"
+    ]
+  },
+  "fonts": [
+    {
+      "family": "MaterialIcons",
+      "fonts": [
+        {
+          "asset": "fonts/MaterialIcons-Regular.otf"
+        }
+      ]
+    },
+    {
+      "family": "JetBrainsMono",
+      "fonts": [
+        {
+          "asset": "assets/fonts/JetBrainsMono-Regular.ttf"
+        }
+      ]
+    },
+    {
+      "family": "Twemoji",
+      "fonts": [
+        {
+          "asset": "assets/fonts/Twemoji.Mozilla.ttf"
+        }
+      ]
+    },
+    {
+      "family": "Icons",
+      "fonts": [
+        {
+          "asset": "assets/fonts/Icons.ttf"
+        }
+      ]
+    },
+    {
+      "family": "packages/cupertino_icons/CupertinoIcons",
+      "fonts": [
+        {
+          "asset": "packages/cupertino_icons/assets/CupertinoIcons.ttf"
+        }
+      ]
+    }
+  ]
+}

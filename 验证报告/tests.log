@@ -1,0 +1,8 @@
+Flutter assets will be downloaded from https://storage.flutter-io.cn. Make sure you trust this source!
+00:00 +0: loading /home/yan/Desktop/workspace/Android/theme-lab/test/theme_catalog_test.dart
+00:00 +0: (setUpAll)
+00:00 +0: export all 189 theme combinations and validate text contrast
+00:00 +1: theme picker, custom colors, modes, specimens and prompt export
+00:03 +2: small screen and maximum text scale have no overflow
+00:04 +3: (tearDownAll)
+00:04 +3: All tests passed!

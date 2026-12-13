@@ -1,0 +1,12 @@
+{
+  "count": 189,
+  "uniqueIds": 189,
+  "tokensPerTheme": 46,
+  "contrastPairsChecked": 1134,
+  "minimumContrast": 4.536246384970285,
+  "minimumAt": [
+    "iris-content-black",
+    "primaryContainer"
+  ],
+  "note": "1134 foreground/background pairs checked; minimum ratio 4.536. This covers color pairs used by the tests, not every accessibility behavior."
+}

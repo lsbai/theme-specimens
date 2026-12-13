@@ -1,0 +1,17 @@
+Verifies
+Verified using v1 scheme (JAR signing): false
+Verified using v2 scheme (APK Signature Scheme v2): true
+Verified using v3 scheme (APK Signature Scheme v3): false
+Verified using v3.1 scheme (APK Signature Scheme v3.1): false
+Verified using v4 scheme (APK Signature Scheme v4): false
+Verified for SourceStamp: false
+Number of signers: 1
+Signer #1 certificate DN: CN=Theme Specimens, O=Local Theme Lab
+Signer #1 certificate SHA-256 digest: 0002c0992b7a08aad47c4b2776a763e92a564a99a935a926210e9b42c4f73a14
+Signer #1 certificate SHA-1 digest: 1c116e92e66e4b459278b1cc151ccdb029538a3a
+Signer #1 certificate MD5 digest: 4da6b4b93f1fe8f54ed35bb68c8486ec
+Signer #1 key algorithm: RSA
+Signer #1 key size (bits): 2048
+Signer #1 public key SHA-256 digest: 76af89865d49d1f246d605919e7243992a3c1858c5ef0c65ff3f5ba48a494de7
+Signer #1 public key SHA-1 digest: 1a2bdf947932d6e3f90b1a12611304d05bc033ab
+Signer #1 public key MD5 digest: e6050c8f393702d323fd5e7d2d693fc1
