@@ -1,0 +1,11 @@
+**/.dart_tool/
+**/build/
+**/.gradle/
+**/local.properties
+**/signing/
+**/.idea/
+*.iml
+base.apk
+**/extracted/
+.toolchains/
+.DS_Store

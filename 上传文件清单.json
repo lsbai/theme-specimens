@@ -1,0 +1,307 @@
+[
+  {
+    "path": ".gitignore",
+    "size": 131,
+    "sha256": "9357d1e26ac618e36469e4996e3ecf441193d463d92744d717661300bd9854eb"
+  },
+  {
+    "path": "LICENSE",
+    "size": 35149,
+    "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+  },
+  {
+    "path": "README.md",
+    "size": 4231,
+    "sha256": "84437e7ca3eda76291f7a64f9e37fb95b4ea335ddef431309f7706b5be206bcd"
+  },
+  {
+    "path": "theme-lab/.gitignore",
+    "size": 756,
+    "sha256": "39ae39e0c1dc4176f03376ad856557215c490b89f647cc4f3996cf7b6459c3ce"
+  },
+  {
+    "path": "theme-lab/.metadata",
+    "size": 968,
+    "sha256": "2aae9bb2d75a7a73b787603d561802e3b067eaa2b30849aa929d7124f41b97dc"
+  },
+  {
+    "path": "theme-lab/LICENSE",
+    "size": 35149,
+    "sha256": "3972dc9744f6499f0f9b2dbf76696f2ae7ad8af9b23dde66d6af86c9dfb36986"
+  },
+  {
+    "path": "theme-lab/README.md",
+    "size": 2346,
+    "sha256": "ee99c0cf34f52e6fb465a7ecf2f459015e558a506e406b0e9e8420d11cc44702"
+  },
+  {
+    "path": "theme-lab/THIRD_PARTY_NOTICES.md",
+    "size": 764,
+    "sha256": "ea090b4f69f85ed9f539f1b22d53b08b18dae92a47123b1e3a3f92b2454c6bb0"
+  },
+  {
+    "path": "theme-lab/analysis_options.yaml",
+    "size": 1474,
+    "sha256": "3c1d3a31c6e127bc372b40c6c19ea4766eed3a024880ea551a55c2dd2efbd9ce"
+  },
+  {
+    "path": "theme-lab/android/.gitignore",
+    "size": 253,
+    "sha256": "b027c9de1011765c015e5819bf857c0d75bfcd0886fb01721c091159012e50f1"
+  },
+  {
+    "path": "theme-lab/android/app/build.gradle.kts",
+    "size": 2190,
+    "sha256": "fd3f83b7840a51f7a8e35990bbb9bd6e746e412d0dc34084075d25dd3ee13ad7"
+  },
+  {
+    "path": "theme-lab/android/app/src/main/AndroidManifest.xml",
+    "size": 2049,
+    "sha256": "cb66b372114008c470b46bb5a9f89b039d307813ce441fe766fa1aaa478644f3"
+  },
+  {
+    "path": "theme-lab/android/app/src/main/kotlin/local/themelab/theme_lab/MainActivity.kt",
+    "size": 1449,
+    "sha256": "e46bf94ceb06a0adfad63f751a032022db0ff20192c606baa62e945c27fed520"
+  },
+  {
+    "path": "theme-lab/android/app/src/main/res/drawable/ic_theme.xml",
+    "size": 553,
+    "sha256": "8c051131d4bac5ee0c941bea392530f349c2be9f7f3952d226e9f4da6ccf99f2"
+  },
+  {
+    "path": "theme-lab/android/app/src/main/res/drawable/launch_background.xml",
+    "size": 434,
+    "sha256": "94433756fe10005ddd6fc55cc5c0b1e9f3c10b66a08ceac795ece6713d34e28a"
+  },
+  {
+    "path": "theme-lab/android/app/src/main/res/values/styles.xml",
+    "size": 996,
+    "sha256": "937d7c82f539c72eb94fd3a3773f29b3d3fef1997213c92cb632298cedf4bda9"
+  },
+  {
+    "path": "theme-lab/android/app/src/main/res/values-night/styles.xml",
+    "size": 995,
+    "sha256": "8c5bad5152f217e837519f9c15211d19f39bd45f5f67faf6dd81cb4b299e518f"
+  },
+  {
+    "path": "theme-lab/android/build.gradle.kts",
+    "size": 537,
+    "sha256": "6a26dba2cb8dfba1e74f540b0d17a89d96c1301d3c3bfda14348bed257fddcba"
+  },
+  {
+    "path": "theme-lab/android/gradle/wrapper/gradle-wrapper.jar",
+    "size": 53636,
+    "sha256": "16caeaf66d57a0d1d2087fef6a97efa62de8da69afa5b908f40db35afc4342da"
+  },
+  {
+    "path": "theme-lab/android/gradle/wrapper/gradle-wrapper.properties",
+    "size": 202,
+    "sha256": "b6af85f4d33860b32baaa0b95368061157e4374b190b81cb658f8757b2db88df"
+  },
+  {
+    "path": "theme-lab/android/gradle.properties",
+    "size": 228,
+    "sha256": "9d7d20077228464fc82f8e2eb1e09d1c9fe0cafaa05c37d9ea6b9fd9d3f59866"
+  },
+  {
+    "path": "theme-lab/android/gradlew",
+    "size": 4971,
+    "sha256": "ec56c02543666d92d9ac5ae7fcc48f88ce4de0deb8b7f9b39928ca46f68c1b2b"
+  },
+  {
+    "path": "theme-lab/android/gradlew.bat",
+    "size": 2404,
+    "sha256": "c13c6e91b9a517783976de213d46398c661ea9e17651376d7301e839eaedcc62"
+  },
+  {
+    "path": "theme-lab/android/settings.gradle.kts",
+    "size": 771,
+    "sha256": "fd28aa10f4f4f4d8adb544e83b8c7c80b27fb4425044f951f6a5434d01d0b8bb"
+  },
+  {
+    "path": "theme-lab/assets/JetBrainsMono-Regular.ttf",
+    "size": 273900,
+    "sha256": "a0bf60ef0f83c5ed4d7a75d45838548b1f6873372dfac88f71804491898d138f"
+  },
+  {
+    "path": "theme-lab/assets/OFL-JetBrainsMono.txt",
+    "size": 4399,
+    "sha256": "a76abf002c49097d146e86740a3105a5d00450b1592e820a1109a8c5680cd697"
+  },
+  {
+    "path": "theme-lab/lib/main.dart",
+    "size": 29659,
+    "sha256": "cb1979dc6575ca3d602cf5334e78e35436e7ab2667ccfd0280cca2addb8de00a"
+  },
+  {
+    "path": "theme-lab/lib/themes.dart",
+    "size": 7867,
+    "sha256": "6f0f083076429c1b706353d63cc41a437ad88d6d6a9e70df412ec829e346c212"
+  },
+  {
+    "path": "theme-lab/pubspec.lock",
+    "size": 7128,
+    "sha256": "907a39491c3843c8e2e3c7f5b306f2f12d6d782e2ed2e175fd59379ff4a90c20"
+  },
+  {
+    "path": "theme-lab/pubspec.yaml",
+    "size": 515,
+    "sha256": "bbefc7008e3c9af5d3b3f915af79417138c54500caa0a725d6d5dc608be64ee2"
+  },
+  {
+    "path": "theme-lab/test/theme_catalog_test.dart",
+    "size": 8956,
+    "sha256": "e078faad6cb6131a869b78a3ee7227e34a15ee1d04c0382795327c16d11f14c1"
+  },
+  {
+    "path": "theme-lab/tool/run.sh",
+    "size": 923,
+    "sha256": "edc65c7094ab88445554811f62e3cdf8fff2b27f864634f2d4070c9b850cdd28"
+  },
+  {
+    "path": "tools/build_catalog.py",
+    "size": 7049,
+    "sha256": "6a76b2a0da3f0b9ef1a03268a1d7a70c2a6a4e8ab2ca886ca93796c03bcf9473"
+  },
+  {
+    "path": "tools/catalog.template.html",
+    "size": 11586,
+    "sha256": "1a3759ac23ffeb90e84e943c1619fc2b7b1c173aae4ee25915e43a74085b80b8"
+  },
+  {
+    "path": "tools/extract_apk.py",
+    "size": 1821,
+    "sha256": "5dc7e6a4bf74b4641081866bb2d94cd7d076def806f38864cd7f76ead7f7ef91"
+  },
+  {
+    "path": "主题资料/主题总览.html",
+    "size": 781545,
+    "sha256": "2f91a8972cb12ab66cd5898efc9e91d5141b9b065e343956e29ae62b4ab2f74c"
+  },
+  {
+    "path": "主题资料/主题表与提示词.md",
+    "size": 9431,
+    "sha256": "e7b07ff18dedb419f3b10ba5d5fe4130eb3711de48c0bd12d6d8493a4e7342cc"
+  },
+  {
+    "path": "主题资料/主题配色.csv",
+    "size": 80342,
+    "sha256": "bdc7edd94ec5ab8cf012ef660c75eb124e684a4b1e0b4d73d3985dbb304c3257"
+  },
+  {
+    "path": "主题资料/主题配色.json",
+    "size": 875268,
+    "sha256": "89a6e9442dd49686d3c47d7efb86acb5e947470032cca40c32f5205ac514c6c9"
+  },
+  {
+    "path": "主题资料/完整提示词/可可棕.md",
+    "size": 68488,
+    "sha256": "c42799112e53e68007a4a328c932b81c9e6721f8fdba246dac9847c1e2990f55"
+  },
+  {
+    "path": "主题资料/完整提示词/嫩叶绿.md",
+    "size": 68488,
+    "sha256": "020aadb32d2128b5951e09f5d87b984d1bf9e58756c8c3befa12194ba7f92f80"
+  },
+  {
+    "path": "主题资料/完整提示词/明黄.md",
+    "size": 68401,
+    "sha256": "6b7488bd8b62357ce260ec8189550d1740696bc1537114ee799484d3f0aa9e95"
+  },
+  {
+    "path": "主题资料/完整提示词/晴空蓝.md",
+    "size": 68485,
+    "sha256": "61bfbcd21b266109c2d3a949ba7f5fa68142b7b3119495bc31abd10afe66c56e"
+  },
+  {
+    "path": "主题资料/完整提示词/藕粉.md",
+    "size": 68404,
+    "sha256": "1b7a4521b3ca373d51d27f556a2ba0ead37b6b93f350c1748fabe77dbb49645c"
+  },
+  {
+    "path": "主题资料/完整提示词/雾蓝灰.md",
+    "size": 68491,
+    "sha256": "e3672496859474d18e222bc203fe5dd82a861a4205b7969831265436e72c2422"
+  },
+  {
+    "path": "主题资料/完整提示词/鸢尾紫.md",
+    "size": 68485,
+    "sha256": "854ffe3745080bdc1b39ff0ad8913a17d803c9edfc2b07a9a7ac26e0fb09f03e"
+  },
+  {
+    "path": "主题资料/预览/01-藕粉深色-主题.png",
+    "size": 141321,
+    "sha256": "74c1f966ce525f96745b251ed370c72e46caf437ea506f30f984994aae4e023f"
+  },
+  {
+    "path": "主题资料/预览/02-藕粉浅色-主题.png",
+    "size": 139269,
+    "sha256": "4e96238b746338f43d9e497296fd44f12111a45c418236ee25fba89c835e16b9"
+  },
+  {
+    "path": "主题资料/预览/03-浅色-控件.png",
+    "size": 145257,
+    "sha256": "227a50d5ec4983cb0def8c6ab74e0948ff563264b0869014e8f9d153682c4d63"
+  },
+  {
+    "path": "主题资料/预览/04-浅色-输入状态.png",
+    "size": 140550,
+    "sha256": "6753fe34a1842da13d5bcf05ebea6b6751fd6cd9e360137733190616858f7376"
+  },
+  {
+    "path": "交付/主题标本-arm64.apk",
+    "size": 17479457,
+    "sha256": "48256ccbac33b5658f31d61933910ee29ec5b034486d7ce95ec97e1e6d3d5e52"
+  },
+  {
+    "path": "交付/主题标本-armv7.apk",
+    "size": 15181337,
+    "sha256": "f8643d74368773262a97c5455ec9c5ed50474f6c146072053a46272710c471af"
+  },
+  {
+    "path": "交付/主题标本源码.zip",
+    "size": 234495,
+    "sha256": "dbae74ef178c3a74efc2cd1f43f18bafa731794c91b5145d4b6185ca0b39b834"
+  },
+  {
+    "path": "验证报告/analyze.log",
+    "size": 199,
+    "sha256": "6edab26afdd196c0920df93531d984d2ca9912ac3d0666b11409191e012090eb"
+  },
+  {
+    "path": "验证报告/apk-badging.log",
+    "size": 963,
+    "sha256": "de9674c42726a5ef4896a0943a846a3c329dc3281e29ce51f8e3caa82bf9a1f2"
+  },
+  {
+    "path": "验证报告/apk-permissions.log",
+    "size": 202,
+    "sha256": "cf2573579586e7a18d66e62d46248b9b6e48f1796e5147d7363217db8003ac45"
+  },
+  {
+    "path": "验证报告/apk-signature.log",
+    "size": 959,
+    "sha256": "a1f95ce979b4f7f6db1f229924cdc48f3c23c01a573a67d84bbf4d9c2a6ca723"
+  },
+  {
+    "path": "验证报告/build.log",
+    "size": 707,
+    "sha256": "6dcb8e72cb03e5597c0d3916ed1100db4994a39d4cefea3e99e18d172878a0bf"
+  },
+  {
+    "path": "验证报告/catalog-validation.json",
+    "size": 358,
+    "sha256": "e206f7ac0c2d0ef71ff415665f2be548c13eb4253f1120a23365b3a9022f8f05"
+  },
+  {
+    "path": "验证报告/tests.log",
+    "size": 477,
+    "sha256": "8e3a988e1a75c42966939224381c754de28f2a0c100bb4e4bce0bab1d53e4e61"
+  },
+  {
+    "path": "验证报告/提取证据.json",
+    "size": 2786,
+    "sha256": "63b67a7ff1d927eba249193549182bd988274277df700b8ba2dab10ef30ef10d"
+  }
+]
