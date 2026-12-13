@@ -1,0 +1,24 @@
+name: theme_lab
+description: Offline Material 3 theme specimens extracted from base.apk.
+publish_to: none
+version: 1.0.0+1
+environment:
+  sdk: ^3.14.0
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  material_ui: 1.11.1
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/OFL-JetBrainsMono.txt
+  fonts:
+    - family: JetBrainsMono
+      fonts:
+        - asset: assets/JetBrainsMono-Regular.ttf
